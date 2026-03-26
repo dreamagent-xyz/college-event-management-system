@@ -368,30 +368,6 @@ The application follows a **Swiss & High-Contrast** design archetype:
 
 ---
 
-## 👥 GitHub Repository Setup
-
-To push this project to GitHub:
-
-```bash
-# Initialize git (if not already done)
-git init
-
-# Add all files
-git add .
-
-# Commit
-git commit -m "feat: Initial commit - College Event Management System"
-
-# Add remote repository (using your personal token)
-git remote add origin https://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@github.com/vikrant-project/college-event-management-system.git
-
-# Push to GitHub (create private repo first)
-git branch -M main
-git push -u origin main
-```
-
-**Note**: Make sure you've created a **private** repository named `college-event-management-system` on GitHub first.
-
 ---
 
 ## ✨ Why Choose This System?
