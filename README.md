@@ -462,7 +462,7 @@ Built as a complete, production-ready college project demonstrating modern full-
 
 For questions or issues:
 * Open an issue on GitHub
-* Email: contact@eventhub.com
+* Email: vikrantranahome@gmail.com
 
 ---
 
